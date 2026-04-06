@@ -1,0 +1,33 @@
+.card {
+  background: var(--accent);
+  border-radius: var(--radius);
+  min-height: 86px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  color: #f2f2f2;
+  gap: 0.3rem;
+}
+
+.card--tall {
+  grid-row: span 2;
+}
+
+.card__title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: #f2f2f2;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.82rem;
+  opacity: 0.85;
+  color: rgba(255, 255, 255, 0.85);
+}
